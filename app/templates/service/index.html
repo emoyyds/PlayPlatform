@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+{% block title %}客服后台{% endblock %}
+{% block content %}
+<div class="row g-4">
+    <div class="col-md-3">
+        <div class="card shadow">
+            <div class="card-header bg-info text-white"><h5>客服后台</h5></div>
+            <div class="list-group list-group-flush">
+                <a href="{{ url_for('service.after_sale_list') }}" class="list-group-item list-group-item-action">售后处理</a>
+                <a href="{{ url_for('order.my_orders') }}" class="list-group-item list-group-item-action">全部订单</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-9">
+        <div class="card shadow">
+            <div class="card-body text-center py-5">
+                <h3>客服工作台</h3>
+                <p class="text-muted">处理售后纠纷，维护平台秩序</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

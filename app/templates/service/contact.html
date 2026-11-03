@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+{% block title %}联系客服{% endblock %}
+
+{% block breadcrumb_item %}
+<li class="breadcrumb-item active">联系客服</li>
+{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <div class="card shadow">
+            <div class="card-header bg-info text-white"><h5>联系官方客服</h5></div>
+            <div class="card-body">
+                <div class="mb-4">
+                    <h6>📞 在线客服</h6>
+                    <p class="text-muted">工作时间：每日 9:00 - 24:00</p>
+                    <a href="#" class="btn btn-primary">进入在线客服对话</a>
+                </div>
+                <hr>
+                <div class="mb-3">
+                    <h6>📋 常见问题</h6>
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item">如何下单？ → 进入打手列表，选择打手后提交订单即可</li>
+                        <li class="list-group-item">如何退款？ → 订单详情页点击「申请售后」，客服24小时内处理</li>
+                        <li class="list-group-item">充值多久到账？ → 充值即时到账，可在钱包查看记录</li>
+                        <li class="list-group-item">会员折扣怎么用？ → 下单时自动抵扣，与订单金额叠加</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

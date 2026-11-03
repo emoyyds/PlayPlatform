@@ -1,0 +1,48 @@
+{% extends 'base.html' %}
+{% block title %}下单{% endblock %}
+
+{% block breadcrumb_item %}
+<li class="breadcrumb-item"><a href="{{ url_for('customer.index') }}">老板中心</a></li>
+<li class="breadcrumb-item active">创建订单</li>
+{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <div class="card shadow">
+            <div class="card-header bg-success text-white"><h5>创建订单</h5></div>
+            <div class="card-body">
+                <form method="POST">
+                    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}" />
+                    <div class="mb-3">
+                        <label class="form-label">选择打手</label>
+                        <select name="player_id" class="form-select" required>
+                            {% for p in players %}
+                            <option value="{{ p.id }}" {% if p.id is equalto(selected_player_id) %}selected{% endif %}>
+                                {{ p.nickname }} - ¥{{ p.unit_price|money }}/局
+                            </option>
+                            {% endfor %}
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">游戏名称</label>
+                        <input type="text" name="game" class="form-control" value="王者荣耀" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">下单模式</label>
+                        <select name="mode" class="form-select">
+                            <option value="per_round">按局计费</option>
+                            <option value="per_hour">按时计费</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">数量（局/小时）</label>
+                        <input type="number" name="quantity" class="form-control" value="1" min="1" required>
+                    </div>
+                    <button class="btn btn-success w-100">提交订单</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

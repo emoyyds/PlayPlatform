@@ -1,0 +1,35 @@
+{% extends 'base.html' %}
+{% block title %}保证金管理{% endblock %}
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <div class="card shadow">
+            <div class="card-header"><h5>打手保证金</h5></div>
+            <div class="card-body">
+                <div class="mb-4">
+                    <p>当前档位：<span class="badge bg-info">{{ deposit.level }}</span></p>
+                    <p>保证金金额：<strong>¥{{ deposit.amount }}</strong></p>
+                    <p>状态：{{ deposit.status }}</p>
+                </div>
+                <form method="POST" action="{{ url_for('finance.deposit_pay') }}" class="mb-3">
+                    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}" />
+                    <h6>缴纳/升级保证金</h6>
+                    <div class="mb-2">
+                        <select name="level" class="form-select">
+                            <option value="low">低档（100元）- 基础接单权限</option>
+                            <option value="mid">中档（300元）- 优先派单</option>
+                            <option value="high">高档（500元）- 高价单权限</option>
+                        </select>
+                    </div>
+                    <input type="number" name="amount" class="form-control mb-2" value="100" min="1">
+                    <button class="btn btn-primary w-100">缴纳</button>
+                </form>
+                <form method="POST" action="{{ url_for('finance.deposit_refund') }}" onsubmit="return confirm('确定申请退还保证金？')">
+                    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}" />
+                    <button class="btn btn-outline-danger w-100">申请退还保证金</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

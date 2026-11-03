@@ -1,0 +1,44 @@
+{% extends 'base.html' %}
+{% block title %}个人资料{% endblock %}
+
+{% block breadcrumb_item %}
+<li class="breadcrumb-item"><a href="{{ url_for('player.index') }}">打手工作台</a></li>
+<li class="breadcrumb-item active">个人资料</li>
+{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <div class="card shadow">
+            <div class="card-header">
+                <h5 class="mb-0">编辑打手资料</h5>
+            </div>
+            <div class="card-body">
+                <form method="POST">
+                    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}" />
+                    <div class="mb-3">
+                        <label class="form-label">昵称</label>
+                        <input type="text" class="form-control" name="nickname" value="{{ current_user.nickname }}">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">擅长游戏</label>
+                        <input type="text" class="form-control" name="game_skills" value="{{ current_user.game_skills }}" placeholder="例如：王者荣耀、英雄联盟">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">单价（元/局）</label>
+                        <input type="number" step="0.01" class="form-control" name="unit_price" value="{{ current_user.unit_price }}">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">在线状态</label>
+                        <select class="form-select" name="online_status">
+                            <option value="online" {% if current_user.online_status=='online' %}selected{% endif %}>在线</option>
+                            <option value="offline" {% if current_user.online_status=='offline' %}selected{% endif %}>离线</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">保存修改</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+{% block title %}在线状态设置{% endblock %}
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <div class="card shadow">
+            <div class="card-header"><h5>在线状态设置</h5></div>
+            <div class="card-body">
+                <p>当前状态：<span class="badge bg-{{ 'success' if current_user.online_status=='online' else 'secondary' }}">{{ current_user.online_status }}</span></p>
+                <div class="d-grid gap-2">
+                    <button class="btn btn-success" onclick="setStatus('online')">上线接单</button>
+                    <button class="btn btn-warning" onclick="setStatus('busy')">忙碌暂不接单</button>
+                    <button class="btn btn-secondary" onclick="setStatus('offline')">下线</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+{% block extra_js %}
+<script>
+        socket.on('connect', () => {
+            socket.emit('join_user_room');
+        });
+        function setStatus(status) {
+            socket.emit('set_online', { status: status }, function (response) {
+                if (response && response.success) {
+                    location.reload();
+                }
+            });
+        }
+</script>
+{% endblock %}

@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>27fa292f-0d83-4e7f-8a8d-e0f7aee79fd9</ProjectGuid>
+    <ProjectHome>.</ProjectHome>
+    <ProjectTypeGuids>{789894c7-04a9-4a11-a6b5-3f4435165112};{1b580a1a-fdb3-4b32-83e1-6407eb2722e6};{349c5851-65df-11da-9384-00065b846f21};{888888a0-9f3d-457c-b088-3a5042f75d52}</ProjectTypeGuids>
+    <StartupFile>run.py</StartupFile>
+    <SearchPath>
+    </SearchPath>
+    <WorkingDirectory>.</WorkingDirectory>
+    <LaunchProvider>Web launcher</LaunchProvider>
+    <WebBrowserUrl>http://127.0.0.1:5000</WebBrowserUrl>
+    <OutputPath>.</OutputPath>
+    <SuppressCollectPythonCloudServiceFiles>true</SuppressCollectPythonCloudServiceFiles>
+    <Name>PlayPlatform</Name>
+    <RootNamespace>PlayPlatform</RootNamespace>
+    <InterpreterId>MSBuild|env|$(MSBuildProjectFullPath)</InterpreterId>
+    <WebBrowserPort>5000</WebBrowserPort>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="app\blueprints\admin.py" />
+    <Compile Include="app\blueprints\auth.py" />
+    <Compile Include="app\blueprints\chat.py" />
+    <Compile Include="app\blueprints\customer.py" />
+    <Compile Include="app\blueprints\finance.py" />
+    <Compile Include="app\blueprints\forum.py" />
+    <Compile Include="app\blueprints\main.py" />
+    <Compile Include="app\blueprints\order.py" />
+    <Compile Include="app\blueprints\player.py" />
+    <Compile Include="app\blueprints\service_staff.py" />
+    <Compile Include="app\blueprints\shop_owner.py" />
+    <Compile Include="app\blueprints\__init__.py" />
+    <Compile Include="app\decorators.py" />
+    <Compile Include="app\extensions.py" />
+    <Compile Include="app\models\chat.py" />
+    <Compile Include="app\models\customer.py" />
+    <Compile Include="app\models\finance.py" />
+    <Compile Include="app\models\forum.py" />
+    <Compile Include="app\models\order.py" />
+    <Compile Include="app\models\player.py" />
+    <Compile Include="app\models\service.py" />
+    <Compile Include="app\models\shop_owner.py" />
+    <Compile Include="app\models\user.py" />
+    <Compile Include="app\models\__init__.py" />
+    <Compile Include="app\services\chat_service.py" />
+    <Compile Include="app\services\finance_service.py" />
+    <Compile Include="app\services\order_service.py" />
+    <Compile Include="app\services\risk_service.py" />
+    <Compile Include="app\services\user_service.py" />
+    <Compile Include="app\socket\chat_events.py" />
+    <Compile Include="app\socket\notify_events.py" />
+    <Compile Include="app\socket\status_events.py" />
+    <Compile Include="app\socket\__init__.py" />
+    <Compile Include="app\utils\common.py" />
+    <Compile Include="app\utils\image_watermark.py" />
+    <Compile Include="app\utils\keyword_filter.py" />
+    <Compile Include="app\utils\pay_sandbox.py" />
+    <Compile Include="app\__init__.py" />
+    <Compile Include="config.py" />
+    <Compile Include="run.py" />
+    <Compile Include="runserver.py" />
+    <Compile Include="PlayPlatform\__init__.py" />
+    <Compile Include="PlayPlatform\views.py" />
+    <Compile Include="temp_create_db.py" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="app\" />
+    <Folder Include="app\blueprints\" />
+    <Folder Include="app\migrations\" />
+    <Folder Include="app\models\" />
+    <Folder Include="app\services\" />
+    <Folder Include="app\socket\" />
+    <Folder Include="app\static\" />
+    <Folder Include="app\static\css\" />
+    <Folder Include="app\static\img\" />
+    <Folder Include="app\static\js\" />
+    <Folder Include="app\static\uploads\" />
+    <Folder Include="app\templates\" />
+    <Folder Include="app\templates\admin\" />
+    <Folder Include="app\templates\auth\" />
+    <Folder Include="app\templates\chat\" />
+    <Folder Include="app\templates\customer\" />
+    <Folder Include="app\templates\finance\" />
+    <Folder Include="app\templates\forum\" />
+    <Folder Include="app\templates\order\" />
+    <Folder Include="app\templates\player\" />
+    <Folder Include="app\templates\service\" />
+    <Folder Include="app\templates\shop_owner\" />
+    <Folder Include="app\utils\" />
+    <Folder Include="PlayPlatform\" />
+    <Folder Include="PlayPlatform\static\" />
+    <Folder Include="PlayPlatform\static\content\" />
+    <Folder Include="PlayPlatform\static\fonts\" />
+    <Folder Include="PlayPlatform\static\scripts\" />
+    <Folder Include="PlayPlatform\templates\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include=".env" />
+    <Content Include="app\templates\auth\login.html" />
+    <Content Include="app\templates\auth\register.html" />
+    <Content Include="app\templates\base.html" />
+    <Content Include="app\templates\chat\room.html" />
+    <Content Include="app\templates\customer\create_order.html" />
+    <Content Include="app\templates\customer\index.html" />
+    <Content Include="app\templates\customer\player_list.html" />
+    <Content Include="app\templates\finance\deposit.html" />
+    <Content Include="app\templates\finance\recharge.html" />
+    <Content Include="app\templates\finance\wallet.html" />
+    <Content Include="app\templates\finance\withdraw.html" />
+    <Content Include="app\templates\forum\create.html" />
+    <Content Include="app\templates\forum\detail.html" />
+    <Content Include="app\templates\forum\index.html" />
+    <Content Include="app\templates\order\detail.html" />
+    <Content Include="app\templates\order\evaluate.html" />
+    <Content Include="app\templates\order\list.html" />
+    <Content Include="app\templates\player\index.html" />
+    <Content Include="app\templates\player\online.html" />
+    <Content Include="app\templates\player\order_detail.html" />
+    <Content Include="app\templates\player\order_hall.html" />
+    <Content Include="app\templates\player\order_list.html" />
+    <Content Include="app\templates\player\profile.html" />
+    <Content Include="app\templates\service\after_sale_list.html" />
+    <Content Include="app\templates\service\contact.html" />
+    <Content Include="app\templates\service\index.html" />
+    <Content Include="app\templates\shop_owner\index.html" />
+    <Content Include="app\templates\shop_owner\player_manage.html" />
+    <Content Include="requirements.txt" />
+    <Content Include="PlayPlatform\static\content\bootstrap.css" />
+    <Content Include="PlayPlatform\static\content\bootstrap.min.css" />
+    <Content Include="PlayPlatform\static\content\site.css" />
+    <Content Include="PlayPlatform\static\fonts\glyphicons-halflings-regular.eot" />
+    <Content Include="PlayPlatform\static\fonts\glyphicons-halflings-regular.svg" />
+    <Content Include="PlayPlatform\static\fonts\glyphicons-halflings-regular.ttf" />
+    <Content Include="PlayPlatform\static\fonts\glyphicons-halflings-regular.woff" />
+    <Content Include="PlayPlatform\static\scripts\bootstrap.js" />
+    <Content Include="PlayPlatform\static\scripts\bootstrap.min.js" />
+    <Content Include="PlayPlatform\static\scripts\jquery-1.10.2.intellisense.js" />
+    <Content Include="PlayPlatform\static\scripts\jquery-1.10.2.js" />
+    <Content Include="PlayPlatform\static\scripts\jquery-1.10.2.min.js" />
+    <Content Include="PlayPlatform\static\scripts\jquery-1.10.2.min.map" />
+    <Content Include="PlayPlatform\static\scripts\jquery.validate-vsdoc.js" />
+    <Content Include="PlayPlatform\static\scripts\jquery.validate.js" />
+    <Content Include="PlayPlatform\static\scripts\jquery.validate.min.js" />
+    <Content Include="PlayPlatform\static\scripts\jquery.validate.unobtrusive.js" />
+    <Content Include="PlayPlatform\static\scripts\jquery.validate.unobtrusive.min.js" />
+    <Content Include="PlayPlatform\static\scripts\modernizr-2.6.2.js" />
+    <Content Include="PlayPlatform\static\scripts\respond.js" />
+    <Content Include="PlayPlatform\static\scripts\respond.min.js" />
+    <Content Include="PlayPlatform\static\scripts\_references.js" />
+    <Content Include="PlayPlatform\templates\about.html" />
+    <Content Include="PlayPlatform\templates\contact.html" />
+    <Content Include="PlayPlatform\templates\index.html" />
+    <Content Include="PlayPlatform\templates\layout.html" />
+    <Content Include="shuoming.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Interpreter Include="env\">
+      <Id>env</Id>
+      <Version>3.14</Version>
+      <Description>env (Python 3.14.3)</Description>
+      <InterpreterPath>Scripts\python.exe</InterpreterPath>
+      <WindowsInterpreterPath>Scripts\pythonw.exe</WindowsInterpreterPath>
+      <PathEnvironmentVariable>PYTHONPATH</PathEnvironmentVariable>
+      <Architecture>X64</Architecture>
+    </Interpreter>
+  </ItemGroup>
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.Web.targets" />
+  <!-- Specify pre- and post-build commands in the BeforeBuild and 
+       AfterBuild targets below. -->
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <AutoAssignPort>True</AutoAssignPort>
+          <UseCustomServer>True</UseCustomServer>
+          <CustomServerUrl>http://localhost</CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}" User="">
+        <WebProjectProperties>
+          <StartPageUrl>
+          </StartPageUrl>
+          <StartAction>CurrentPage</StartAction>
+          <AspNetDebugging>True</AspNetDebugging>
+          <SilverlightDebugging>False</SilverlightDebugging>
+          <NativeDebugging>False</NativeDebugging>
+          <SQLDebugging>False</SQLDebugging>
+          <ExternalProgram>
+          </ExternalProgram>
+          <StartExternalURL>
+          </StartExternalURL>
+          <StartCmdLineArguments>
+          </StartCmdLineArguments>
+          <StartWorkingDirectory>
+          </StartWorkingDirectory>
+          <EnableENC>False</EnableENC>
+          <AlwaysStartWebServerOnDebug>False</AlwaysStartWebServerOnDebug>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+</Project>

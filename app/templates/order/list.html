@@ -1,0 +1,98 @@
+{% extends 'base.html' %}
+{% block title %}我的订单{% endblock %}
+
+{% block breadcrumb_item %}
+<li class="breadcrumb-item"><a href="{{ url_for('customer.index') }}">老板中心</a></li>
+<li class="breadcrumb-item active">我的订单</li>
+{% endblock %}
+
+{% block content %}
+<!-- 筛选栏 -->
+<div class="card shadow mb-3">
+    <div class="card-body py-2">
+        <form method="GET" class="row g-2 align-items-center">
+            <div class="col-auto">
+                <span class="small text-muted">筛选：</span>
+            </div>
+            <div class="col-auto">
+                <a href="{{ url_for('order.my_orders') }}" class="btn btn-sm btn-outline-secondary {% if not request.args.get('status') %}active{% endif %}">全部</a>
+                <a href="{{ url_for('order.my_orders') }}?status=pending_accept" class="btn btn-sm btn-outline-secondary {% if request.args.get('status')=='pending_accept' %}active{% endif %}">待接单</a>
+                <a href="{{ url_for('order.my_orders') }}?status=playing" class="btn btn-sm btn-outline-secondary {% if request.args.get('status')=='playing' %}active{% endif %}">进行中</a>
+                <a href="{{ url_for('order.my_orders') }}?status=pending_confirm" class="btn btn-sm btn-outline-secondary {% if request.args.get('status')=='pending_confirm' %}active{% endif %}">待确认</a>
+                <a href="{{ url_for('order.my_orders') }}?status=completed" class="btn btn-sm btn-outline-secondary {% if request.args.get('status')=='completed' %}active{% endif %}">已完成</a>
+                <a href="{{ url_for('order.my_orders') }}?status=after_sale" class="btn btn-sm btn-outline-secondary {% if request.args.get('status')=='after_sale' %}active{% endif %}">售后中</a>
+            </div>
+            <div class="col-auto ms-auto">
+                <div class="input-group input-group-sm">
+                    <input type="text" name="order_no" class="form-control" placeholder="搜索订单号" value="{{ request.args.get('order_no','') }}">
+                    <button class="btn btn-outline-secondary">搜索</button>
+                </div>
+            </div>
+        </form>
+    </div>
+</div>
+
+<!-- 订单表格 -->
+<div class="card shadow">
+    <div class="card-header"><h5 class="mb-0">订单列表</h5></div>
+    <div class="card-body">
+        <div class="table-responsive">
+            <table class="table table-hover">
+                <thead>
+                    <tr>
+                        <th>订单号</th>
+                        <th>游戏</th>
+                        <th>打手</th>
+                        <th>金额</th>
+                        <th>状态</th>
+                        <th>下单时间</th>
+                        <th>操作</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for order in orders %}
+                    <tr>
+                        <td>{{ order.order_no }}</td>
+                        <td>{{ order.game }}</td>
+                        <td>{{ order.player.nickname }}</td>
+                        <td>¥{{ order.total_amount|money }}</td>
+                        <td>
+                            {% set status_map = {
+                            'pending_accept':'待接单',
+                            'playing':'进行中',
+                            'pending_confirm':'待确认',
+                            'completed':'已完成',
+                            'after_sale':'售后中',
+                            'refunded':'已退款',
+                            'cancelled':'已取消'
+                            } %}
+                            {% set badge_map = {
+                            'pending_accept':'warning',
+                            'playing':'primary',
+                            'pending_confirm':'info',
+                            'completed':'success',
+                            'after_sale':'danger',
+                            'refunded':'secondary',
+                            'cancelled':'secondary'
+                            } %}
+                            <span class="badge bg-{{ badge_map.get(order.status, 'secondary') }}">
+                                {{ status_map.get(order.status, order.status) }}
+                            </span>
+                        </td>
+                        <td>{{ order.create_time.strftime('%Y-%m-%d %H:%M') }}</td>
+                        <td>
+                            <a href="{{ url_for('order.detail', order_id=order.id) }}" class="btn btn-sm btn-outline-primary">详情</a>
+                            {% if order.chat_group %}
+                            <a href="{{ url_for('chat.group_chat', group_id=order.chat_group.id) }}" class="btn btn-sm btn-outline-success">群聊</a>
+                            {% endif %}
+                        </td>
+                    </tr>
+                    {% else %}
+                    <tr><td colspan="7" class="text-center text-muted py-4">暂无订单</td></tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+{% endblock %}

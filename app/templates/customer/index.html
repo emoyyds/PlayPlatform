@@ -1,0 +1,187 @@
+{% extends 'base.html' %}
+{% block title %}老板中心{% endblock %}
+
+{% block breadcrumb_item %}
+<li class="breadcrumb-item active">老板中心</li>
+{% endblock %}
+
+{% block content %}
+<div class="row g-4">
+    <!-- 左侧侧边栏 -->
+    <div class="col-md-3">
+        <div class="card shadow">
+            <div class="card-header bg-success text-white"><h5>老板中心</h5></div>
+            <div class="list-group list-group-flush">
+                <a href="{{ url_for('order.player_list') }}" class="list-group-item list-group-item-action">
+                    🎮 打手列表
+                </a>
+                <a href="{{ url_for('order.my_orders') }}" class="list-group-item list-group-item-action">
+                    📋 我的订单
+                </a>
+                <a href="{{ url_for('finance.wallet') }}" class="list-group-item list-group-item-action">
+                    💰 我的钱包
+                </a>
+                <a href="{{ url_for('finance.recharge') }}" class="list-group-item list-group-item-action">
+                    💳 充值储值
+                </a>
+                <a href="#" class="list-group-item list-group-item-action">
+                    ⭐ 我的收藏
+                </a>
+            </div>
+        </div>
+        <!-- 固定客服入口 -->
+        <div class="card shadow mt-3">
+            <div class="card-body text-center p-3">
+                <a href="{{ url_for('service.contact') }}" class="btn btn-outline-primary w-100">
+                    📞 联系官方客服
+                </a>
+                <p class="small text-muted mb-0 mt-2">工作时间 9:00-24:00</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 右侧内容区 -->
+    <div class="col-md-9">
+        <!-- 欢迎+账户概览 -->
+        <div class="card shadow mb-4">
+            <div class="card-body">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <h3>欢迎回来，{{ current_user.nickname or current_user.username }}</h3>
+                        <p class="text-muted mb-0">
+                            会员等级：
+                            <span class="badge bg-warning">
+                                {% set level_map = {'normal':'普通会员','silver':'白银会员','gold':'黄金会员','diamond':'钻石会员'} %}
+                                {{ level_map.get(current_user.member_level, '普通会员') }}
+                            </span>
+                            &nbsp;|&nbsp; 累计消费：¥{{ current_user.total_spent|money }}
+                        </p>
+                    </div>
+                    <div class="col-md-6 text-end">
+                        <a href="{{ url_for('order.player_list') }}" class="btn btn-success btn-lg">挑选打手 立即下单</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 数据卡片 -->
+        <div class="row g-3 mb-4">
+            <div class="col-md-4">
+                <div class="card shadow h-100">
+                    <div class="card-body">
+                        <h6 class="text-muted">账户余额</h6>
+                        <h4 class="text-primary">¥{{ current_user.wallet.balance|money }}</h4>
+                        <a href="{{ url_for('finance.recharge') }}" class="small">立即充值 →</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card shadow h-100">
+                    <div class="card-body">
+                        <h6 class="text-muted">进行中订单</h6>
+                        <h4 class="text-warning">{{ pending_count or 0 }}</h4>
+                        <a href="{{ url_for('order.my_orders') }}?status=playing" class="small">查看订单 →</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card shadow h-100">
+                    <div class="card-body">
+                        <h6 class="text-muted">待确认订单</h6>
+                        <h4 class="text-success">{{ confirm_count or 0 }}</h4>
+                        <a href="{{ url_for('order.my_orders') }}?status=pending_confirm" class="small">去确认 →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 推荐打手 -->
+        <div class="card shadow mb-4">
+            <div class="card-header d-flex justify-content-between align-items-center">
+                <h5 class="mb-0">✨ 推荐打手</h5>
+                <a href="{{ url_for('order.player_list') }}" class="small">查看全部 →</a>
+            </div>
+            <div class="card-body">
+                <div class="row g-3">
+                    {% for player in recommend_players %}
+                    <div class="col-md-4">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <div class="d-flex align-items-center mb-2">
+                                    <img src="{{ player.avatar }}" class="rounded-circle me-2" width="40" height="40">
+                                    <div>
+                                        <h6 class="mb-0">{{ player.nickname }}</h6>
+                                        <small class="text-muted">
+                                            {{ player.rating }} ★
+                                            <span class="badge bg-{{ 'success' if player.online_status=='online' else 'secondary' }} ms-1">
+                                                {{ '在线' if player.online_status=='online' else '离线' }}
+                                            </span>
+                                        </small>
+                                    </div>
+                                </div>
+                                <p class="small mb-1">擅长：{{ player.game_skills or '通用' }}</p>
+                                <p class="text-primary fw-bold mb-2">¥{{ player.unit_price|money }} / 局</p>
+                                <a href="{{ url_for('order.create_order', player_id=player.id) }}" class="btn btn-sm btn-success w-100">下单</a>
+                            </div>
+                        </div>
+                    </div>
+                    {% else %}
+                    <div class="col-12 text-center text-muted py-3">暂无推荐打手</div>
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+
+        <!-- 会员权益说明 -->
+        <div class="card shadow">
+            <div class="card-header"><h5 class="mb-0">🎖️ 会员权益</h5></div>
+            <div class="card-body">
+                <div class="row g-3">
+                    <div class="col-md-3">
+                        <div class="border rounded p-3 text-center">
+                            <h6>普通会员</h6>
+                            <p class="small text-muted mb-1">注册即享</p>
+                            <ul class="small text-start mb-0">
+                                <li>基础下单功能</li>
+                                <li>标准客服响应</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="border rounded p-3 text-center border-warning">
+                            <h6 class="text-warning">白银会员</h6>
+                            <p class="small text-muted mb-1">累计消费满300元</p>
+                            <ul class="small text-start mb-0">
+                                <li>下单95折优惠</li>
+                                <li>优先匹配打手</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="border rounded p-3 text-center border-primary">
+                            <h6 class="text-primary">黄金会员</h6>
+                            <p class="small text-muted mb-1">累计消费满1000元</p>
+                            <ul class="small text-start mb-0">
+                                <li>下单9折优惠</li>
+                                <li>专属客服通道</li>
+                                <li>免费退单2次/月</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="border rounded p-3 text-center border-danger">
+                            <h6 class="text-danger">钻石会员</h6>
+                            <p class="small text-muted mb-1">累计消费满3000元</p>
+                            <ul class="small text-start mb-0">
+                                <li>下单85折优惠</li>
+                                <li>专属店长对接</li>
+                                <li>无限次免费退单</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,98 @@
+{% extends 'base.html' %}
+{% block title %}打手列表{% endblock %}
+
+{% block breadcrumb_item %}
+<li class="breadcrumb-item"><a href="{{ url_for('customer.index') }}">老板中心</a></li>
+<li class="breadcrumb-item active">打手列表</li>
+{% endblock %}
+
+{% block content %}
+<!-- 筛选栏 -->
+<div class="card shadow mb-4">
+    <div class="card-body">
+        <form method="GET" class="row g-3 align-items-end">
+            <div class="col-md-2">
+                <label class="form-label small">搜索昵称</label>
+                <input type="text" name="keyword" class="form-control" placeholder="输入昵称" value="{{ keyword }}">
+            </div>
+            <div class="col-md-2">
+                <label class="form-label small">游戏</label>
+                <select name="game" class="form-select">
+                    {% for opt in game_options %}
+                    <option value="{{ opt.value }}" {% if opt.selected %}selected{% endif %}>{{ opt.label }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+            <div class="col-md-2">
+                <label class="form-label small">价格区间</label>
+                <select name="price" class="form-select">
+                    {% for opt in price_options %}
+                    <option value="{{ opt.value }}" {% if opt.selected %}selected{% endif %}>{{ opt.label }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+            <div class="col-md-2">
+                <label class="form-label small">评分</label>
+                <select name="rating" class="form-select">
+                    {% for opt in rating_options %}
+                    <option value="{{ opt.value }}" {% if opt.selected %}selected{% endif %}>{{ opt.label }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+            <div class="col-md-2">
+                <label class="form-label small">状态</label>
+                <div class="form-check mt-1">
+                    <input class="form-check-input" type="checkbox" name="online_only" id="onlineOnly" value="1" {% if online_only %}checked{% endif %}>
+                    <label class="form-check-label small" for="onlineOnly">只看在线</label>
+                </div>
+            </div>
+            <div class="col-md-2">
+                <button class="btn btn-primary w-100">筛选</button>
+            </div>
+        </form>
+    </div>
+</div>
+<!-- 打手列表 -->
+<div class="card shadow">
+    <div class="card-header d-flex justify-content-between align-items-center">
+        <h5 class="mb-0">打手列表</h5>
+        <small class="text-muted">共 {{ players|length }} 位打手</small>
+    </div>
+    <div class="card-body">
+        <div class="row g-3">
+            {% for player in players %}
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center mb-3">
+                            <img src="{{ player.avatar }}" class="rounded-circle me-3" width="50" height="50">
+                            <div class="flex-grow-1">
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <h6 class="mb-0">{{ player.nickname }}</h6>
+                                    <span class="badge bg-{{ 'success' if player.online_status == 'online' else 'secondary' }}">
+                                        {{ '在线' if player.online_status == 'online' else '离线' }}
+                                    </span>
+                                </div>
+                                <small class="text-muted">
+                                    {{ player.rating }} ★ | {{ player.total_orders }} 单
+                                </small>
+                            </div>
+                        </div>
+                        <p class="mb-1 small">擅长：{{ player.game_skills or '通用陪玩' }}</p>
+                        <div class="d-flex justify-content-between align-items-center mt-3">
+                            <span class="text-primary fw-bold">¥{{ player.unit_price|money }} / 局</span>
+                            <div>
+                                <button class="btn btn-sm btn-outline-secondary me-1">收藏</button>
+                                <a href="{{ url_for('order.create_order', player_id=player.id) }}" class="btn btn-sm btn-success">下单</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            {% else %}
+            <div class="col-12 text-center py-5 text-muted">暂无符合条件的打手</div>
+            {% endfor %}
+        </div>
+    </div>
+</div>
+{% endblock %}
