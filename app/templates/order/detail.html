@@ -1,0 +1,45 @@
+{% extends 'base.html' %}
+{% block title %}订单详情{% endblock %}
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-8">
+        <div class="card shadow">
+            <div class="card-header d-flex justify-content-between align-items-center">
+                <h5 class="mb-0">订单详情 - {{ order.order_no }}</h5>
+                <span class="badge bg-primary">{{ order.status }}</span>
+            </div>
+            <div class="card-body">
+                <div class="row mb-3">
+                    <div class="col-6"><strong>游戏：</strong>{{ order.game }}</div>
+                    <div class="col-6"><strong>数量：</strong>{{ order.quantity }} 局</div>
+                    <div class="col-6"><strong>单价：</strong>¥{{ order.unit_price }}</div>
+                    <div class="col-6"><strong>总金额：</strong>¥{{ order.total_amount }}</div>
+                    <div class="col-6"><strong>老板：</strong>{{ order.customer.nickname }}</div>
+                    <div class="col-6"><strong>打手：</strong>{{ order.player.nickname }}</div>
+                </div>
+                <hr>
+                <div class="d-grid gap-2 d-md-flex justify-content-md-end">
+                    {% if order.chat_group %}
+                    <a href="{{ url_for('chat.group_chat', group_id=order.chat_group.id) }}" class="btn btn-success">进入订单群</a>
+                    {% endif %}
+                    {% if current_user.role == 'player' and order.status == 'playing' %}
+                    <a href="{{ url_for('order.finish_order', order_id=order.id) }}" class="btn btn-primary">提交完成</a>
+                    {% endif %}
+                    {% if current_user.role == 'customer' and order.status == 'pending_confirm' %}
+                    <a href="{{ url_for('order.confirm_order', order_id=order.id) }}" class="btn btn-success">确认完成</a>
+                    {% endif %}
+                    {% if current_user.role == 'customer' and order.status in ['playing','pending_confirm','completed'] %}
+                    <a href="{{ url_for('order.after_sale', order_id=order.id) }}" class="btn btn-warning">申请售后</a>
+                    {% endif %}
+                </div>
+                {% if order.evaluation_score %}
+                <hr>
+                <h6>评价：</h6>
+                <p>评分：{{ order.evaluation_score }} ★</p>
+                <p>{{ order.evaluation_content }}</p>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

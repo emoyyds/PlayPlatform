@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+{% block title %}发布帖子{% endblock %}
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-8">
+        <div class="card shadow">
+            <div class="card-header"><h5>发布新帖</h5></div>
+            <div class="card-body">
+                <form method="POST">
+                    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}" />
+                    <div class="mb-3">
+                        <label class="form-label">标题</label>
+                        <input type="text" name="title" class="form-control" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">分类</label>
+                        <select name="category" class="form-select">
+                            <option value="experience">经验交流</option>
+                            <option value="skill">接单技巧</option>
+                            <option value="feedback">问题反馈</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">内容</label>
+                        <textarea name="content" class="form-control" rows="8" required></textarea>
+                    </div>
+                    <button class="btn btn-primary">发布</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

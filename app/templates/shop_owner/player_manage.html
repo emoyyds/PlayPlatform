@@ -1,0 +1,50 @@
+{% extends 'base.html' %}
+{% block title %}打手管理{% endblock %}
+{% block content %}
+<div class="card shadow mb-4">
+    <div class="card-header"><h5>添加打手</h5></div>
+    <div class="card-body">
+        <form method="POST" action="{{ url_for('shop_owner.add_player') }}" class="row g-3">
+            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}" />
+            <div class="col-md-3">
+                <input type="text" name="username" class="form-control" placeholder="用户名" required>
+            </div>
+            <div class="col-md-3">
+                <input type="text" name="nickname" class="form-control" placeholder="昵称">
+            </div>
+            <div class="col-md-2">
+                <input type="number" name="unit_price" class="form-control" placeholder="单价" value="20">
+            </div>
+            <div class="col-md-2">
+                <input type="text" name="password" class="form-control" placeholder="密码" value="123456">
+            </div>
+            <div class="col-md-2">
+                <button class="btn btn-primary w-100">添加</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<div class="card shadow">
+    <div class="card-header"><h5>打手列表</h5></div>
+    <div class="card-body">
+        <table class="table">
+            <thead>
+                <tr><th>ID</th><th>用户名</th><th>昵称</th><th>单价</th><th>评分</th><th>状态</th></tr>
+            </thead>
+            <tbody>
+                {% for p in players %}
+                <tr>
+                    <td>{{ p.id }}</td>
+                    <td>{{ p.username }}</td>
+                    <td>{{ p.nickname }}</td>
+                    <td>¥{{ p.unit_price }}</td>
+                    <td>{{ p.rating }}</td>
+                    <td>{{ p.status }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</div>
+{% endblock %}

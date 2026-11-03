@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% block title %}充值{% endblock %}
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-5">
+        <div class="card shadow">
+            <div class="card-header"><h5>账户充值</h5></div>
+            <div class="card-body">
+                <form method="POST">
+                    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}" />
+                    <div class="mb-3">
+                        <label class="form-label">充值金额</label>
+                        <input type="number" name="amount" class="form-control" value="100" min="1" required>
+                    </div>
+                    <p class="text-muted small">* 开发环境模拟充值，点击立即到账</p>
+                    <button class="btn btn-primary w-100">立即充值</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,43 @@
+{% extends 'base.html' %}
+{% block title %}提现中心{% endblock %}
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <div class="card shadow">
+            <div class="card-header"><h5>申请提现</h5></div>
+            <div class="card-body">
+                <p>可用余额：<strong>¥{{ current_user.wallet.balance }}</strong></p>
+                <form method="POST">
+                    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}" />
+                    <div class="mb-3">
+                        <label class="form-label">提现金额</label>
+                        <input type="number" name="amount" class="form-control" min="10" required>
+                        <small class="text-muted">最低10元，超出100元收取1%手续费</small>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">收款账号（支付宝/银行卡）</label>
+                        <input type="text" name="account" class="form-control" required>
+                    </div>
+                    <button class="btn btn-primary w-100">提交提现</button>
+                </form>
+                <hr>
+                <h6>提现记录</h6>
+                <div class="table-responsive">
+                    <table class="table table-sm">
+                        <thead><tr><th>金额</th><th>状态</th><th>时间</th></tr></thead>
+                        <tbody>
+                            {% for r in records %}
+                            <tr>
+                                <td>¥{{ r.real_amount }}</td>
+                                <td>{{ r.status }}</td>
+                                <td>{{ r.create_time.strftime('%m-%d %H:%M') }}</td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

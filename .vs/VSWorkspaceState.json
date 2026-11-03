@@ -1,0 +1,14 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\app",
+    "\\app\\blueprints",
+    "\\app\\models",
+    "\\app\\socket",
+    "\\app\\templates",
+    "\\app\\templates\\chat",
+    "\\app\\templates\\player"
+  ],
+  "SelectedNode": "\\app\\models\\chat.py",
+  "PreviewInSolutionExplorer": false
+}

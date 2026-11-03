@@ -1,0 +1,40 @@
+{% extends 'base.html' %}
+{% block title %}售后处理{% endblock %}
+{% block content %}
+<div class="card shadow">
+    <div class="card-header"><h5>售后申请列表</h5></div>
+    <div class="card-body">
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>订单号</th>
+                    <th>退款金额</th>
+                    <th>状态</th>
+                    <th>下单时间</th>
+                    <th>操作</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for order in orders %}
+                <tr>
+                    <td>{{ order.order_no }}</td>
+                    <td>¥{{ order.refund_amount }}</td>
+                    <td>{{ order.after_sale_status }}</td>
+                    <td>{{ order.create_time.strftime('%Y-%m-%d %H:%M') }}</td>
+                    <td>
+                        {% if order.after_sale_status == 'applying' %}
+                        <form method="POST" action="{{ url_for('service.process_after_sale', order_id=order.id) }}" class="d-inline">
+                            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}" />
+                            <button name="action" value="agree" class="btn btn-sm btn-success">同意退款</button>
+                            <button name="action" value="reject" class="btn btn-sm btn-danger">驳回</button>
+                        </form>
+                        {% endif %}
+                        <a href="{{ url_for('order.detail', order_id=order.id) }}" class="btn btn-sm btn-outline-primary">详情</a>
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+{% block title %}申请售后{% endblock %}
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-7">
+        <div class="card shadow">
+            <div class="card-header"><h5 class="mb-0">申请售后 - {{ order.order_no }}</h5></div>
+            <div class="card-body">
+                <form method="POST">
+                    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}" />
+                    <div class="mb-3">
+                        <label class="form-label" for="reason">售后原因</label>
+                        <textarea id="reason" name="reason" class="form-control" rows="4" required></textarea>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label" for="refund_amount">申请退款金额</label>
+                        <input id="refund_amount" name="refund_amount" type="number" class="form-control"
+                               min="0" max="{{ order.total_amount }}" step="0.01" value="{{ order.total_amount }}" required>
+                    </div>
+                    <button class="btn btn-warning">提交申请</button>
+                    <a href="{{ url_for('order.detail', order_id=order.id) }}" class="btn btn-outline-secondary">返回订单</a>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

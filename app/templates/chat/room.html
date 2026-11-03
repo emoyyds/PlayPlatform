@@ -1,0 +1,76 @@
+{% extends 'base.html' %}
+{% block title %}{{ group.group_name }}{% endblock %}
+{% block content %}
+<div class="chat-container card shadow">
+    <div class="card-header"><h5 class="mb-0">{{ group.group_name }}</h5></div>
+
+    <div class="chat-messages" id="chat-box">
+        {% for msg in messages %}
+        <div class="message-item {% if msg.sender_id == current_user.id %}message-self{% endif %}">
+            <small class="text-muted">{{ msg.sender.nickname or msg.sender.username }}</small>
+            <div class="message-content">{{ msg.content }}</div>
+            <small class="text-muted">{{ msg.send_time.strftime('%H:%M:%S') }}</small>
+        </div>
+        {% endfor %}
+    </div>
+
+    <div class="card-footer">
+        <div class="input-group">
+            <input type="text" id="msg-input" class="form-control" placeholder="输入消息...">
+            <button class="btn btn-primary" id="send-btn">发送</button>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+const chatGroupId = '{{ group.id }}';
+const chatBox = document.getElementById('chat-box');
+const messageInput = document.getElementById('msg-input');
+
+function appendChatMessage(data) {
+    const item = document.createElement('div');
+    item.className = `message-item ${data.sender_id === myUserId ? 'message-self' : ''}`;
+
+    const sender = document.createElement('small');
+    sender.className = 'text-muted';
+    sender.textContent = data.sender_name;
+
+    const content = document.createElement('div');
+    content.className = 'message-content';
+    content.textContent = data.content;
+
+    const time = document.createElement('small');
+    time.className = 'text-muted';
+    time.textContent = data.time;
+
+    item.append(sender, content, time);
+    chatBox.append(item);
+    chatBox.scrollTop = chatBox.scrollHeight;
+}
+
+switchChatGroup(chatGroupId);
+
+socket.on('new_message', function (data) {
+    if (String(data.group_id) === chatGroupId) {
+        appendChatMessage(data);
+    }
+});
+
+document.getElementById('send-btn').addEventListener('click', function () {
+    const content = messageInput.value.trim();
+    if (!content) return;
+
+    socket.emit('send_message', { group_id: chatGroupId, content: content });
+    messageInput.value = '';
+});
+
+messageInput.addEventListener('keydown', function (event) {
+    if (event.key === 'Enter') {
+        event.preventDefault();
+        document.getElementById('send-btn').click();
+    }
+});
+</script>
+{% endblock %}

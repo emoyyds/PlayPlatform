@@ -1,0 +1,46 @@
+{% extends 'base.html' %}
+{% block title %}我的钱包{% endblock %}
+{% block content %}
+<div class="row g-4">
+    <div class="col-md-4">
+        <div class="card shadow bg-primary text-white">
+            <div class="card-body">
+                <h6>可用余额</h6>
+                <h2>¥{{ wallet.balance }}</h2>
+                <p class="mb-0 small">冻结金额：¥{{ wallet.frozen_amount }}</p>
+            </div>
+            <div class="card-footer bg-transparent d-flex justify-content-between">
+                <a href="{{ url_for('finance.recharge') }}" class="btn btn-light btn-sm">充值</a>
+                <a href="{{ url_for('finance.withdraw') }}" class="btn btn-outline-light btn-sm">提现</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-8">
+        <div class="card shadow">
+            <div class="card-header"><h5>交易记录</h5></div>
+            <div class="card-body">
+                <div class="table-responsive">
+                    <table class="table table-sm">
+                        <thead>
+                            <tr><th>类型</th><th>金额</th><th>余额</th><th>备注</th><th>时间</th></tr>
+                        </thead>
+                        <tbody>
+                            {% for tx in transactions %}
+                            <tr>
+                                <td>{{ tx.type }}</td>
+                                <td class="{{ 'text-success' if tx.amount>0 else 'text-danger' }}">
+                                    {{ '+' if tx.amount>0 else '' }}{{ tx.amount }}
+                                </td>
+                                <td>¥{{ tx.balance_after }}</td>
+                                <td>{{ tx.remark }}</td>
+                                <td>{{ tx.create_time.strftime('%m-%d %H:%M') }}</td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

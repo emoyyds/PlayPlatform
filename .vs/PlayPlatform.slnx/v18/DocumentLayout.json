@@ -1,0 +1,1050 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\visual stdio\\1\\PlayPlatform\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\run.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:run.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\blueprints\\chat.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\blueprints\\chat.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\models\\chat.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\models\\chat.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\blueprints\\order.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\blueprints\\order.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\__init__.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\__init__.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\socket\\chat_events.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\socket\\chat_events.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\base.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\templates\\base.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\socket\\__init__.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\socket\\__init__.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\player\\order_detail.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\templates\\player\\order_detail.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\player\\order_list.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\templates\\player\\order_list.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\blueprints\\player.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\blueprints\\player.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\chat\\room.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\templates\\chat\\room.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\decorators.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\decorators.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\player\\profile.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\templates\\player\\profile.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\blueprints\\auth.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\blueprints\\auth.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\models\\user.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\models\\user.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\models\\finance.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\models\\finance.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\customer\\create_order.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\templates\\customer\\create_order.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\player\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\templates\\player\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\player\\order_hall.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\templates\\player\\order_hall.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\customer\\player_list.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\templates\\customer\\player_list.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\order\\list.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\templates\\order\\list.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\blueprints\\customer.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\blueprints\\customer.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\service\\contact.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\templates\\service\\contact.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\blueprints\\service_staff.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\blueprints\\service_staff.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\customer\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\templates\\customer\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\forum\\create.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\templates\\forum\\create.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\extensions.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\extensions.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\finance\\deposit.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\templates\\finance\\deposit.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\finance\\withdraw.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\templates\\finance\\withdraw.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\forum\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\templates\\forum\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\temp_create_db.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:temp_create_db.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\shuoming.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:shuoming.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\forum\\detail.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\templates\\forum\\detail.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\shop_owner\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\templates\\shop_owner\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\service\\after_sale_list.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\templates\\service\\after_sale_list.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\shop_owner\\player_manage.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\templates\\shop_owner\\player_manage.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\service\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\templates\\service\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\finance\\recharge.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\templates\\finance\\recharge.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\finance\\wallet.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\templates\\finance\\wallet.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\order\\evaluate.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\templates\\order\\evaluate.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\order\\detail.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\templates\\order\\detail.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\player\\online.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\templates\\player\\online.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\socket\\notify_events.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\socket\\notify_events.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\blueprints\\shop_owner.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\blueprints\\shop_owner.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\socket\\status_events.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\socket\\status_events.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\blueprints\\forum.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\blueprints\\forum.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\blueprints\\finance.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\blueprints\\finance.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\models\\forum.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\models\\forum.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\auth\\login.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\templates\\auth\\login.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\auth\\register.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\templates\\auth\\register.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\utils\\common.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\utils\\common.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\utils\\keyword_filter.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\utils\\keyword_filter.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\models\\order.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\models\\order.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\utils\\image_watermark.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\utils\\image_watermark.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\blueprints\\main.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\blueprints\\main.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\.env||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:.env||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\config.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:config.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\runserver.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:runserver.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\blueprints\\admin.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\blueprints\\admin.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\blueprints\\__init__.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\blueprints\\__init__.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\app\\models\\__init__.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:app\\models\\__init__.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\requirements.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:requirements.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|E:\\visual stdio\\1\\PlayPlatform\\PlayPlatform\\views.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{27FA292F-0D83-4E7F-8A8D-E0F7AEE79FD9}|PlayPlatform.pyproj|solutionrelative:PlayPlatform\\views.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "run.py",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\run.py",
+              "RelativeDocumentMoniker": "run.py",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\run.py",
+              "RelativeToolTip": "run.py",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAswAYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-10-10T09:41:52.993Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "chat.py",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\models\\chat.py",
+              "RelativeDocumentMoniker": "app\\models\\chat.py",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\models\\chat.py",
+              "RelativeToolTip": "app\\models\\chat.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-10-10T09:55:36.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "chat_events.py",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\socket\\chat_events.py",
+              "RelativeDocumentMoniker": "app\\socket\\chat_events.py",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\socket\\chat_events.py",
+              "RelativeToolTip": "app\\socket\\chat_events.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-10-10T09:31:27.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "__init__.py (app)",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\__init__.py",
+              "RelativeDocumentMoniker": "app\\__init__.py",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\__init__.py",
+              "RelativeToolTip": "app\\__init__.py",
+              "ViewState": "AgIAADoAAAAAAAAAAAAYwEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-10-10T09:14:19.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "chat.py",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\blueprints\\chat.py",
+              "RelativeDocumentMoniker": "app\\blueprints\\chat.py",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\blueprints\\chat.py",
+              "RelativeToolTip": "app\\blueprints\\chat.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-10-10T09:25:27.234Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "base.html",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\base.html",
+              "RelativeDocumentMoniker": "app\\templates\\base.html",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\base.html",
+              "RelativeToolTip": "app\\templates\\base.html",
+              "ViewState": "AgIAABEBAAAAAAAAAAAAACMBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-10-10T09:58:56.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "__init__.py (app.socket)",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\socket\\__init__.py",
+              "RelativeDocumentMoniker": "app\\socket\\__init__.py",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\socket\\__init__.py",
+              "RelativeToolTip": "app\\socket\\__init__.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-10-13T07:12:24.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "order.py",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\blueprints\\order.py",
+              "RelativeDocumentMoniker": "app\\blueprints\\order.py",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\blueprints\\order.py",
+              "RelativeToolTip": "app\\blueprints\\order.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-10-10T10:11:13.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "order_detail.html",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\player\\order_detail.html",
+              "RelativeDocumentMoniker": "app\\templates\\player\\order_detail.html",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\player\\order_detail.html",
+              "RelativeToolTip": "app\\templates\\player\\order_detail.html",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAAAGUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-10-11T05:45:35.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "order_list.html",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\player\\order_list.html",
+              "RelativeDocumentMoniker": "app\\templates\\player\\order_list.html",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\player\\order_list.html",
+              "RelativeToolTip": "app\\templates\\player\\order_list.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-10-11T05:45:21.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "player.py",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\blueprints\\player.py",
+              "RelativeDocumentMoniker": "app\\blueprints\\player.py",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\blueprints\\player.py",
+              "RelativeToolTip": "app\\blueprints\\player.py",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAAAFQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-10-10T09:26:00.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "room.html",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\chat\\room.html",
+              "RelativeDocumentMoniker": "app\\templates\\chat\\room.html",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\chat\\room.html",
+              "RelativeToolTip": "app\\templates\\chat\\room.html",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-10-10T09:59:47.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "decorators.py",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\decorators.py",
+              "RelativeDocumentMoniker": "app\\decorators.py",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\decorators.py",
+              "RelativeToolTip": "app\\decorators.py",
+              "ViewState": "AgIAACAAAAAAAAAAAAAowDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-10-10T09:00:43.007Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "profile.html",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\player\\profile.html",
+              "RelativeDocumentMoniker": "app\\templates\\player\\profile.html",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\player\\profile.html",
+              "RelativeToolTip": "app\\templates\\player\\profile.html",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwB0AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-10-11T05:45:52.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "auth.py",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\blueprints\\auth.py",
+              "RelativeDocumentMoniker": "app\\blueprints\\auth.py",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\blueprints\\auth.py",
+              "RelativeToolTip": "app\\blueprints\\auth.py",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-10-10T09:23:26.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "user.py",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\models\\user.py",
+              "RelativeDocumentMoniker": "app\\models\\user.py",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\models\\user.py",
+              "RelativeToolTip": "app\\models\\user.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-10-10T09:55:26.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "finance.py",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\models\\finance.py",
+              "RelativeDocumentMoniker": "app\\models\\finance.py",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\models\\finance.py",
+              "RelativeToolTip": "app\\models\\finance.py",
+              "ViewState": "AgIAADAAAAAAAAAAAAAowEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-10-10T10:10:31.326Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "create_order.html",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\customer\\create_order.html",
+              "RelativeDocumentMoniker": "app\\templates\\customer\\create_order.html",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\customer\\create_order.html",
+              "RelativeToolTip": "app\\templates\\customer\\create_order.html",
+              "ViewState": "AgIAABwAAAAAAAAAAAAYwCsAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-10-10T10:16:02.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "index.html",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\player\\index.html",
+              "RelativeDocumentMoniker": "app\\templates\\player\\index.html",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\player\\index.html",
+              "RelativeToolTip": "app\\templates\\player\\index.html",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAQwGUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-10-10T10:00:19.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "order_hall.html",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\player\\order_hall.html",
+              "RelativeDocumentMoniker": "app\\templates\\player\\order_hall.html",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\player\\order_hall.html",
+              "RelativeToolTip": "app\\templates\\player\\order_hall.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-10-10T10:14:39.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "player_list.html",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\customer\\player_list.html",
+              "RelativeDocumentMoniker": "app\\templates\\customer\\player_list.html",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\customer\\player_list.html",
+              "RelativeToolTip": "app\\templates\\customer\\player_list.html",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAAB0AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-10-10T10:15:43.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "list.html",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\order\\list.html",
+              "RelativeDocumentMoniker": "app\\templates\\order\\list.html",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\order\\list.html",
+              "RelativeToolTip": "app\\templates\\order\\list.html",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwGIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-10-10T10:16:45.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "customer.py",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\blueprints\\customer.py",
+              "RelativeDocumentMoniker": "app\\blueprints\\customer.py",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\blueprints\\customer.py",
+              "RelativeToolTip": "app\\blueprints\\customer.py",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAYwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-10-10T09:25:36.873Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "contact.html",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\service\\contact.html",
+              "RelativeDocumentMoniker": "app\\templates\\service\\contact.html",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\service\\contact.html",
+              "RelativeToolTip": "app\\templates\\service\\contact.html",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAYwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-10-11T04:46:35.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "service_staff.py",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\blueprints\\service_staff.py",
+              "RelativeDocumentMoniker": "app\\blueprints\\service_staff.py",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\blueprints\\service_staff.py",
+              "RelativeToolTip": "app\\blueprints\\service_staff.py",
+              "ViewState": "AgIAACkAAAAAAAAAAAAIwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-10-10T09:26:05.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "index.html",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\customer\\index.html",
+              "RelativeDocumentMoniker": "app\\templates\\customer\\index.html",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\customer\\index.html",
+              "RelativeToolTip": "app\\templates\\customer\\index.html",
+              "ViewState": "AgIAAKcAAAAAAAAAAAAYwLsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-10-10T10:15:11.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "create.html",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\forum\\create.html",
+              "RelativeDocumentMoniker": "app\\templates\\forum\\create.html",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\forum\\create.html",
+              "RelativeToolTip": "app\\templates\\forum\\create.html",
+              "ViewState": "AgIAABIAAAAAAAAAAAAIwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-10-10T10:19:14.897Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "extensions.py",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\extensions.py",
+              "RelativeDocumentMoniker": "app\\extensions.py",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\extensions.py",
+              "RelativeToolTip": "app\\extensions.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-10-10T09:00:43.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "deposit.html",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\finance\\deposit.html",
+              "RelativeDocumentMoniker": "app\\templates\\finance\\deposit.html",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\finance\\deposit.html",
+              "RelativeToolTip": "app\\templates\\finance\\deposit.html",
+              "ViewState": "AgIAABEAAAAAAAAAAAAIwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-10-10T10:18:24.508Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "withdraw.html",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\finance\\withdraw.html",
+              "RelativeDocumentMoniker": "app\\templates\\finance\\withdraw.html",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\finance\\withdraw.html",
+              "RelativeToolTip": "app\\templates\\finance\\withdraw.html",
+              "ViewState": "AgIAABwAAAAAAAAAAAAIwCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-10-10T10:18:39.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "index.html",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\forum\\index.html",
+              "RelativeDocumentMoniker": "app\\templates\\forum\\index.html",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\forum\\index.html",
+              "RelativeToolTip": "app\\templates\\forum\\index.html",
+              "ViewState": "AgIAABwAAAAAAAAAAAAIwCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-10-10T10:18:58.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "temp_create_db.py",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\temp_create_db.py",
+              "RelativeDocumentMoniker": "temp_create_db.py",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\temp_create_db.py",
+              "RelativeToolTip": "temp_create_db.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-10-10T10:34:41.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "shuoming.txt",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\shuoming.txt",
+              "RelativeDocumentMoniker": "shuoming.txt",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\shuoming.txt",
+              "RelativeToolTip": "shuoming.txt",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAAsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-10-10T09:12:48.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "detail.html",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\forum\\detail.html",
+              "RelativeDocumentMoniker": "app\\templates\\forum\\detail.html",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\forum\\detail.html",
+              "RelativeToolTip": "app\\templates\\forum\\detail.html",
+              "ViewState": "AgIAABsAAAAAAAAAAAAIwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-10-10T10:19:28.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "index.html",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\shop_owner\\index.html",
+              "RelativeDocumentMoniker": "app\\templates\\shop_owner\\index.html",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\shop_owner\\index.html",
+              "RelativeToolTip": "app\\templates\\shop_owner\\index.html",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAIwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-10-10T10:19:48.894Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "after_sale_list.html",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\service\\after_sale_list.html",
+              "RelativeDocumentMoniker": "app\\templates\\service\\after_sale_list.html",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\service\\after_sale_list.html",
+              "RelativeToolTip": "app\\templates\\service\\after_sale_list.html",
+              "ViewState": "AgIAABkAAAAAAAAAAAAIwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-10-10T10:20:27.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "player_manage.html",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\shop_owner\\player_manage.html",
+              "RelativeDocumentMoniker": "app\\templates\\shop_owner\\player_manage.html",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\shop_owner\\player_manage.html",
+              "RelativeToolTip": "app\\templates\\shop_owner\\player_manage.html",
+              "ViewState": "AgIAACMAAAAAAAAAAAAIwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-10-10T10:20:01.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "index.html",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\service\\index.html",
+              "RelativeDocumentMoniker": "app\\templates\\service\\index.html",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\service\\index.html",
+              "RelativeToolTip": "app\\templates\\service\\index.html",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAIwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-10-10T10:20:14.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "recharge.html",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\finance\\recharge.html",
+              "RelativeDocumentMoniker": "app\\templates\\finance\\recharge.html",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\finance\\recharge.html",
+              "RelativeToolTip": "app\\templates\\finance\\recharge.html",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAIwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-10-10T10:18:09.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "wallet.html",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\finance\\wallet.html",
+              "RelativeDocumentMoniker": "app\\templates\\finance\\wallet.html",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\finance\\wallet.html",
+              "RelativeToolTip": "app\\templates\\finance\\wallet.html",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAIwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-10-10T10:17:55.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "evaluate.html",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\order\\evaluate.html",
+              "RelativeDocumentMoniker": "app\\templates\\order\\evaluate.html",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\order\\evaluate.html",
+              "RelativeToolTip": "app\\templates\\order\\evaluate.html",
+              "ViewState": "AgIAABAAAAAAAAAAAAAIwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-10-10T10:17:23.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "detail.html",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\order\\detail.html",
+              "RelativeDocumentMoniker": "app\\templates\\order\\detail.html",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\order\\detail.html",
+              "RelativeToolTip": "app\\templates\\order\\detail.html",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAIwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-10-10T10:17:05.879Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "online.html",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\player\\online.html",
+              "RelativeDocumentMoniker": "app\\templates\\player\\online.html",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\player\\online.html",
+              "RelativeToolTip": "app\\templates\\player\\online.html",
+              "ViewState": "AgIAABAAAAAAAAAAAAAIwBAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-10-10T10:14:53.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "notify_events.py",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\socket\\notify_events.py",
+              "RelativeDocumentMoniker": "app\\socket\\notify_events.py",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\socket\\notify_events.py",
+              "RelativeToolTip": "app\\socket\\notify_events.py",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAIwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-10-10T09:31:32.906Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "shop_owner.py",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\blueprints\\shop_owner.py",
+              "RelativeDocumentMoniker": "app\\blueprints\\shop_owner.py",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\blueprints\\shop_owner.py",
+              "RelativeToolTip": "app\\blueprints\\shop_owner.py",
+              "ViewState": "AgIAACEAAAAAAAAAAAAIwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-10-10T09:26:12.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "status_events.py",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\socket\\status_events.py",
+              "RelativeDocumentMoniker": "app\\socket\\status_events.py",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\socket\\status_events.py",
+              "RelativeToolTip": "app\\socket\\status_events.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-10-10T09:31:38.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "forum.py",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\blueprints\\forum.py",
+              "RelativeDocumentMoniker": "app\\blueprints\\forum.py",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\blueprints\\forum.py",
+              "RelativeToolTip": "app\\blueprints\\forum.py",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAIwFMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-10-10T09:25:43.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "finance.py",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\blueprints\\finance.py",
+              "RelativeDocumentMoniker": "app\\blueprints\\finance.py",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\blueprints\\finance.py",
+              "RelativeToolTip": "app\\blueprints\\finance.py",
+              "ViewState": "AgIAALMAAAAAAAAAAAAIwMEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-10-10T10:11:39.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "forum.py",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\models\\forum.py",
+              "RelativeDocumentMoniker": "app\\models\\forum.py",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\models\\forum.py",
+              "RelativeToolTip": "app\\models\\forum.py",
+              "ViewState": "AgIAABEAAAAAAAAAAAAIwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-10-10T10:10:46.96Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "login.html",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\auth\\login.html",
+              "RelativeDocumentMoniker": "app\\templates\\auth\\login.html",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\auth\\login.html",
+              "RelativeToolTip": "app\\templates\\auth\\login.html",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAswBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-10-10T09:59:16.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "register.html",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\auth\\register.html",
+              "RelativeDocumentMoniker": "app\\templates\\auth\\register.html",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\templates\\auth\\register.html",
+              "RelativeToolTip": "app\\templates\\auth\\register.html",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAswC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-10-10T09:59:29.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "common.py",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\utils\\common.py",
+              "RelativeDocumentMoniker": "app\\utils\\common.py",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\utils\\common.py",
+              "RelativeToolTip": "app\\utils\\common.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-10-10T10:07:42.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "keyword_filter.py",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\utils\\keyword_filter.py",
+              "RelativeDocumentMoniker": "app\\utils\\keyword_filter.py",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\utils\\keyword_filter.py",
+              "RelativeToolTip": "app\\utils\\keyword_filter.py",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-10-10T09:58:37.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "order.py",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\models\\order.py",
+              "RelativeDocumentMoniker": "app\\models\\order.py",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\models\\order.py",
+              "RelativeToolTip": "app\\models\\order.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-10-10T09:55:47.575Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "image_watermark.py",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\utils\\image_watermark.py",
+              "RelativeDocumentMoniker": "app\\utils\\image_watermark.py",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\utils\\image_watermark.py",
+              "RelativeToolTip": "app\\utils\\image_watermark.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-10-10T10:07:43.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "main.py",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\blueprints\\main.py",
+              "RelativeDocumentMoniker": "app\\blueprints\\main.py",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\blueprints\\main.py",
+              "RelativeToolTip": "app\\blueprints\\main.py",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAgwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-10-10T09:56:29.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": ".env",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\.env",
+              "RelativeDocumentMoniker": ".env",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\.env",
+              "RelativeToolTip": ".env",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-10-10T09:50:18.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "config.py",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\config.py",
+              "RelativeDocumentMoniker": "config.py",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\config.py",
+              "RelativeToolTip": "config.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-10-10T09:47:14.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "runserver.py",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\runserver.py",
+              "RelativeDocumentMoniker": "runserver.py",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\runserver.py",
+              "RelativeToolTip": "runserver.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-10-10T09:09:50.592Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "admin.py",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\blueprints\\admin.py",
+              "RelativeDocumentMoniker": "app\\blueprints\\admin.py",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\blueprints\\admin.py",
+              "RelativeToolTip": "app\\blueprints\\admin.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-10-10T09:24:07.941Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "__init__.py",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\blueprints\\__init__.py",
+              "RelativeDocumentMoniker": "app\\blueprints\\__init__.py",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\blueprints\\__init__.py",
+              "RelativeToolTip": "app\\blueprints\\__init__.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-10-10T09:18:38.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "__init__.py",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\app\\models\\__init__.py",
+              "RelativeDocumentMoniker": "app\\models\\__init__.py",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\app\\models\\__init__.py",
+              "RelativeToolTip": "app\\models\\__init__.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-10-10T09:18:22.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "requirements.txt",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\requirements.txt",
+              "RelativeDocumentMoniker": "requirements.txt",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\requirements.txt",
+              "RelativeToolTip": "requirements.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-10-10T09:03:29.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "views.py",
+              "DocumentMoniker": "E:\\visual stdio\\1\\PlayPlatform\\PlayPlatform\\views.py",
+              "RelativeDocumentMoniker": "PlayPlatform\\views.py",
+              "ToolTip": "E:\\visual stdio\\1\\PlayPlatform\\PlayPlatform\\views.py",
+              "RelativeToolTip": "PlayPlatform\\views.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-10-10T08:58:31.349Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
