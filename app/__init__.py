@@ -1,7 +1,6 @@
 import os
 
 from flask import Flask
-from .config import Config
 from .extensions import db, login_manager, socketio, csrf, migrate
 from .models.user import User
 
